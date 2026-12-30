@@ -23,7 +23,7 @@ if [ ! -s "$TARGET" ] && [ -r "$SRC_DIR/${APP_ID}.svg" ] && [ -w "$ICON_DIR" ]; 
     touch "$ICON_DIR" "$THEME_DIR"
 fi
 
-if [ "$1" = "--toggle-icon" ]; then
+if [ "$1" = "--flatpak-toggle-icon" ]; then
     CURRENT=$(cat "$STATE_FILE" 2>/dev/null || echo "default")
 
     if [ "$CURRENT" = "default" ]; then
