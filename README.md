@@ -1,2 +1,3 @@
-# simple-icon-toggle
-simple icon toggle for flatpak
+# flatpak-toggle-icon
+
+simple icon toggle for flatpak (not ready yet)
